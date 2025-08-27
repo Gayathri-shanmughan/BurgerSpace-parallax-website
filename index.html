@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Parallax Restaurant</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body{
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    }
+    #logo1 span{
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    
+    }
+    header span{
+        font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    }
+    .parallax {
+      background-attachment: fixed;
+      background-position: center;
+      background-repeat: no-repeat;
+      background-size: cover;
+    }
+    /* Navbar effects */
+
+  </style>
+</head>
+<body class="text-gray-800">
+
+<header id="siteNav" class="fixed inset-x-0 top-0 z-50 transition-all duration-300 bg-white backdrop-blur-md">
+  <div class="mx-auto max-w-7xl">
+    <div class="flex h-16 items-center justify-between">
+      
+      <a href="#" class="flex items-center gap-3 text-black p-5">
+        <span class="font-normal  text-xl">BurgerSpace</span>
+      </a>
+
+     
+      <nav class="hidden md:flex items-center gap-8 text-sm text-black p-5 font-semibold" >
+        <a href="#home" class="hover:text-yellow-400">Home</a>
+        <a href="#about" class="hover:text-yellow-400">About Us</a>
+        <a href="#menu" class="hover:text-yellow-400">Menu</a>
+        <a href="#book" class="hover:text-yellow-400">Contact</a>
+      </nav>
+    </div>
+  </div>
+</header>
+
+<section class="parallax h-screen flex items-center justify-center text-white text-center"
+  style="background-image: url('https://images.pexels.com/photos/7786565/pexels-photo-7786565.jpeg');" id="home">
+
+  <div class="bg-black/40 p-10 rounded-xl mt-20">
+    <h1 class="text-5xl font-extrabold leading-tight">Delicious Food <br> For You</h1>
+    <p class="mt-4 text-lg font-light">Fresh • Juicy • Irresistible</p>
+    <a href="#projects" class="mt-6 inline-block bg-yellow-500 hover:bg-yellow-600 text-black font-semibold py-3 px-6 rounded-full transition">Explore Menu</a>
+  </div>
+</section>
+
+
+
+  <section class="py-20 px-10 bg-white/50 backdrop-glass text-center">
+    <h2 class="text-4xl font-bold text-black mb-6" id="about">About Us</h2>
+    <p class="max-w-2xl mx-auto text-lg text-black">
+     At Burger Space, we believe food is more than just a meal – it’s an experience. Our journey began with a simple passion for crafting burgers that burst with flavor, using only the freshest ingredients and a touch of creativity. Whether it’s a quick bite with friends, a family dinner, or a late-night craving, we serve every dish with love, warmth, and a promise to make you feel right at home.
+    </p>
+  </section>
+
+  
+  <section class="py-20 px-10 bg-gray-100  text-center">
+    <h2 class="text-4xl font-bold text-black mb-10" id="menu">Our Menu</h2>
+    <div class="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+      <div class="bg-white p-6 rounded-2xl shadow-lg">
+        <img src="https://images.pexels.com/photos/15076692/pexels-photo-15076692.jpeg" alt="Dish" class="rounded-xl mb-4">
+        <h3 class="text-2xl font-semibold">Chicken Burger</h3>
+        <p class="text-gray-600 mt-2">Juicy grilled chicken patty stacked with fresh lettuce, creamy mayo, and melted cheese – a perfect bite of comfort.</p>
+        <button type="button" class="text-white my-3 bg-gray-800 hover:bg-gray-900 focus:outline-none focus:ring-4 focus:ring-gray-300 font-medium rounded-lg text-sm px-5 py-2.5 me-2 mb-2 dark:bg-gray-800 dark:hover:bg-gray-700 dark:focus:ring-gray-700 dark:border-gray-700">Order Now</button>
+
+    </div>
+      <div class="bg-white p-6 rounded-2xl shadow-lg">
+        <img src="https://images.pexels.com/photos/1600714/pexels-photo-1600714.jpeg" alt="Dish" class="rounded-xl mb-4">
+        <h3 class="text-2xl font-semibold">Chicken Sandwich</h3>
+        <p class="text-gray-600 mt-2">Tender chicken strips layered with crisp veggies and a tangy sauce, all tucked into soft toasted bread.</p>
+        <button type="button" class="text-white my-3 bg-gray-800 hover:bg-gray-900 focus:outline-none focus:ring-4 focus:ring-gray-300 font-medium rounded-lg text-sm px-5 py-2.5 me-2 mb-2 dark:bg-gray-800 dark:hover:bg-gray-700 dark:focus:ring-gray-700 dark:border-gray-700">Order Now</button>
+
+    </div>
+      <div class="bg-white p-6 rounded-2xl shadow-lg">
+        <img src="https://images.pexels.com/photos/2092507/pexels-photo-2092507.jpeg" alt="Dish" class="rounded-xl mb-4">
+        <h3 class="text-2xl font-semibold">Tacos </h3>
+        <p class="text-gray-600 mt-2">Crispy shells filled with seasoned meat, fresh salsa, and a sprinkle of cheese – a fiesta in every bite.</p>
+        <button type="button" class="text-white my-3 bg-gray-800 hover:bg-gray-900 focus:outline-none focus:ring-4 focus:ring-gray-300 font-medium rounded-lg text-sm px-5 py-2.5 me-2 mb-2 dark:bg-gray-800 dark:hover:bg-gray-700 dark:focus:ring-gray-700 dark:border-gray-700">Order Now</button>
+
+    </div><br>
+    </div>
+    <div class="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+      <div class="bg-white p-6 rounded-2xl shadow-lg">
+        <img src="https://images.pexels.com/photos/8375038/pexels-photo-8375038.jpeg" alt="Dish" class="rounded-xl mb-4">
+        <h3 class="text-2xl font-semibold">Mojito</h3>
+        <p class="text-gray-600 mt-2">Refreshing mint, zesty lime, and a sparkling fizz come together in this classic, cool cocktail.</p>
+        <button type="button" class="text-white my-3 bg-gray-800 hover:bg-gray-900 focus:outline-none focus:ring-4 focus:ring-gray-300 font-medium rounded-lg text-sm px-5 py-2.5 me-2 mb-2 dark:bg-gray-800 dark:hover:bg-gray-700 dark:focus:ring-gray-700 dark:border-gray-700">Order Now</button>
+
+    </div>
+      <div class="bg-white p-6 rounded-2xl shadow-lg">
+        <img src="https://images.pexels.com/photos/33617641/pexels-photo-33617641.jpeg" alt="Dish" class="rounded-xl mb-4">
+        <h3 class="text-2xl font-semibold">Iced Americano</h3>
+        <p class="text-gray-600 mt-2">Bold espresso poured over ice, smooth and refreshing – your daily boost, chilled to perfection.</p>
+        <button type="button" class="text-white my-3 bg-gray-800 hover:bg-gray-900 focus:outline-none focus:ring-4 focus:ring-gray-300 font-medium rounded-lg text-sm px-5 py-2.5 me-2 mb-2 dark:bg-gray-800 dark:hover:bg-gray-700 dark:focus:ring-gray-700 dark:border-gray-700">Order Now</button>
+
+    </div>
+      <div class="bg-white p-6 rounded-2xl shadow-lg">
+        <img src="https://images.pexels.com/photos/257816/pexels-photo-257816.jpeg" alt="Dish" class="rounded-xl mb-4">
+        <h3 class="text-2xl font-semibold">Veg salad</h3>
+        <p class="text-gray-600 mt-2">A colorful mix of farm-fresh veggies tossed in a light dressing – crisp, healthy, and delicious.</p>
+        <button type="button" class="text-white my-3 bg-gray-800 hover:bg-gray-900 focus:outline-none focus:ring-4 focus:ring-gray-300 font-medium rounded-lg text-sm px-5 py-2.5 me-2 mb-2 dark:bg-gray-800 dark:hover:bg-gray-700 dark:focus:ring-gray-700 dark:border-gray-700">Order Now</button>
+
+    </div>
+    </div>
+  </section>
+  
+  <section class="parallax h-[80vh] flex items-center justify-center text-white" style="background-image: url('https://images.pexels.com/photos/33573200/pexels-photo-33573200.jpeg');" id="book">
+    <div class="bg-black bg-opacity-40 p-8 rounded-xl text-center">
+      <h2 class="text-4xl font-bold mb-4">Reserve Your Table</h2>
+      
+<form class="max-w-sm mx-auto">
+    <label for="phone-input" class="block mb-2 text-left text-sm font-medium text-gray-900 dark:text-white">Phone number</label>
+    <div class="flex  mt-2">
+        
+        
+        <div class="relative w-full">
+            <input type="text" id="phone-input" aria-describedby="helper-text-explanation" class="block p-2.5 w-full z-20 text-sm text-black bg-white  rounded-lg border-s-0 border border-gray-300 focus:ring-blue-500 focus:border-blue-500 dark:bg-white dark:placeholder-gray-600 dark:text-black dark:focus:border-blue-500" placeholder="phone-number" required />
+        </div>
+    </div>
+        <div class="mt-4">
+        <label for="mail" class="block mb-2 text-left text-sm font-medium text-gray-900 dark:text-white">Email</label>
+        <input type="mail" name="mail" id="password" placeholder="Email" class="bg-white border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-blue-500 focus:border-blue-500 block w-full p-2.5  dark:placeholder-gray-600 dark:text-white" required />
+    </div>
+    <div class="flex items-center mt-4 mb-4">
+        <input id="terms" aria-describedby="terms" type="checkbox" class="w-4 h-4 border  rounded-sm  focus:ring-3 focus:ring-blue-300 dark:focus:ring-blue-600 dark:ring-offset-gray-800" required="">
+        <label for="terms" class="text-gray-500 dark:text-gray-300 ms-2 text-sm">I accept the <a class="font-medium text-blue-600 hover:underline dark:text-blue-500" href="#">Terms and Conditions</a></label>
+    </div>
+    <button type="submit" class="text-white w-full bg-yellow-600 focus:ring-4 focus:ring-blue-300 font-medium rounded-lg text-sm px-5 py-2.5 me-2 mb-2 focus:outline-none hover:bg-yellow-700 dark:focus:ring-blue-800">Book Now</button>
+</form>
+</div>
+  </section>
+
+
+  
+
+<footer class="bg-white rounded-lg shadow-sm ">
+    <div class="w-full max-w-screen-xl mx-auto p-4 md:py-8">
+        <div class="sm:flex sm:items-center sm:justify-between">
+            <a href="https://flowbite.com/" class="flex items-center mb-4 sm:mb-0 space-x-3 rtl:space-x-reverse "id="logo1">
+                <span class="self-center text-2xl font-semibold whitespace-nowrap dark:text-black" >BurgerSpace</span>
+            </a>
+            <ul class="flex flex-wrap items-center mb-6 text-sm font-medium text-black sm:mb-0 dark:text-black">
+                <li>
+                    <a href="#" class="hover:underline me-4 md:me-6">About</a>
+                </li>
+                <li>
+                    <a href="#" class="hover:underline me-4 md:me-6">Privacy Policy</a>
+                </li>
+                <li>
+                    <a href="#" class="hover:underline me-4 md:me-6">Licensing</a>
+                </li>
+                <li>
+                    <a href="#" class="hover:underline">Contact</a>
+                </li>
+            </ul>
+        </div>
+        <hr class="my-6 border-gray-200 sm:mx-auto dark:border-gray-700 lg:my-8" />
+        <span class="block text-sm text-white sm:text-center dark:text-black">© 2023 <a href="" class="hover:underline">BurgerSpace™</a>. All Rights Reserved.</span>
+    </div>
+</footer>
+
+
+
+</body>
+</html>
